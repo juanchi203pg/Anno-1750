@@ -17,8 +17,8 @@ Start with a disposable profile / world, same Java 21 and NeoForge baseline. Do 
 - [ ] Add selected structure compatibility JAR and ONE village provider; verify no vanilla/fantasy loot and incompatible blocks before enabling others.
 - [ ] Execute MCA test sequence from MCA_PLAYER2.md.
 
-## Starting port — specification only, for director review
-Select a sheltered coastal location after testing TFC climate, freshwater, grain growing season, shipping depth and nearby forestry. Build dock, warehouses, marketplace, inn, workshops, modest houses, agriculture and connecting roads with TFC materials / Roads and Roofs. Prioritize actor-accessible doors, beds and workstations. Stage population: 5, 15, then 30–50. Use Forgematica and original/adaptable properly licensed schematics, with material conversion reviewed against TFC blockstates; no map assets or schematics yet imported.
+## Starting port — provisional design, for director review
+Select a sheltered coastal location after testing TFC climate, freshwater, grain growing season, shipping depth and nearby forestry. Build dock, warehouses, marketplace, inn, workshops, modest houses, agriculture and connecting roads with TFC materials / Roads and Roofs. Prioritize actor-accessible doors, beds and workstations. Stage population: 5, 15, then 30–50. Use Forgematica and original/adaptable properly licensed schematics, with material conversion reviewed against TFC blockstates; eight original modules now exist; no third-party map assets imported.
 
 The shared LORE.md establishes three survivors of the Providence; the department brief describes arriving by ship at a colonial port. Director must decide how the opening reconciles these before building the final spawn sequence. No new nation, religion, culture or historical event finalized.
 
@@ -33,3 +33,9 @@ The shared LORE.md establishes three survivors of the Providence; the department
   stability, stairs and MCA building qualification. Runtime remains blocked.
 - [ ] Validate policy against actual MCA 7.8.4 generated config and run
   offline, then consented Player2 dedicated-server trials.
+
+## Third spike — assembled prototype
+- [x] Align floor levels, validate 14 distinct non-overlapping footprints and all road approaches.
+- [x] Generated manual-only functions match the checked layout; all 28 offline tests pass.
+- [ ] Follow [PORT_PROTOTYPE.md](PORT_PROTOTYPE.md) in a disposable TFC world; record partial command failures, block updates and visual/physical pathfinding.
+- [ ] Compare candidate real coastal sites before selecting an arrival port.

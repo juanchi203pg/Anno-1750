@@ -53,3 +53,16 @@ structure-mod JARs and flags registry references, overlapping resources,
 potential fantasy content and progression rewards. Baseline tested on the
 actual supplied TFC and TFC Ruins JARs. Use this before adding providers.
 There are now 21 passing offline tests.
+
+## Third deliverable: assembled port prototype
+
+[Prototype placement guide](docs/PORT_PROTOTYPE.md) and
+[layout JSON](structures/port_prototype_layout.json) describe 14 plots
+connected by 846 blocks of streets. Four manual-only placement functions
+are included in the port kit directory. The build tool
+[`assemble_port.py`](tools/assemble_port.py) verifies road materials, plot
+overlaps, floor levels and connected approaches before packaging a test ZIP.
+28 offline tests pass; the layout is not a runtime-verified world or final
+town. Use an empty surveyed plot and staged commands; placement overwrites
+blocks. [World Bible proposal](docs/WORLD_BIBLE_PROPOSAL.md) is deliberately
+non-canon and awaits director review.

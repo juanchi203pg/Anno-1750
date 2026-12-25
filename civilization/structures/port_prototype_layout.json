@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "orientation": "north-facing waterfront",
+  "road_state": "rnr:rock/gravel_road/limestone",
+  "walking_surface_y": 1,
+  "plots": [
+    {"name":"landing","template":"pier","anchor":[7,-3,-13],"entrance":[10,-1],"stage":"waterfront"},
+    {"name":"cargo","template":"warehouse","anchor":[3,0,3],"entrance":[10,3],"stage":"waterfront"},
+    {"name":"craft","template":"workshop","anchor":[23,0,3],"entrance":[28,3],"stage":"waterfront"},
+    {"name":"market","template":"market","anchor":[38,1,4],"entrance":[45,4],"stage":"waterfront"},
+    {"name":"lodging","template":"tavern","anchor":[58,0,3],"entrance":[66,3],"stage":"waterfront"},
+    {"name":"house_1","template":"cottage","anchor":[5,0,24],"entrance":[9,24],"stage":"residential"},
+    {"name":"house_2","template":"cottage","anchor":[18,0,24],"entrance":[22,24],"stage":"residential"},
+    {"name":"house_3","template":"cottage","anchor":[31,0,24],"entrance":[35,24],"stage":"residential"},
+    {"name":"house_4","template":"cottage","anchor":[5,0,39],"entrance":[9,39],"stage":"residential"},
+    {"name":"house_5","template":"cottage","anchor":[18,0,39],"entrance":[22,39],"stage":"residential"},
+    {"name":"house_6","template":"cottage","anchor":[31,0,39],"entrance":[35,39],"stage":"residential"},
+    {"name":"community","template":"assembly_hall","anchor":[48,0,24],"entrance":[54,24],"stage":"residential"},
+    {"name":"field_1","template":"farm_plot","anchor":[63,1,26],"entrance":[70,26],"stage":"fields"},
+    {"name":"field_2","template":"farm_plot","anchor":[63,1,42],"entrance":[70,42],"stage":"fields"}
+  ],
+  "roads": [
+    [0,0,80,2],
+    [44,3,46,3],
+    [0,3,2,38],
+    [3,21,60,23],
+    [3,36,39,38],
+    [78,3,80,41],
+    [63,23,77,25],
+    [63,39,77,41]
+  ]
+}
