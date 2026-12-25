@@ -13,7 +13,13 @@ from zipfile import ZipFile
 class NBT:
     """Small big-endian NBT reader for Java structure files (not chunk regions)."""
     def __init__(self, data: bytes):
-        self.stream = io.BytesIO(gzip.decompress(data) if data[:2] == b"\x1f\x8b" else data)
+        max_size = 64 * 1024 * 1024
+        if data[:2] == b"\x1f\x8b":
+            with gzip.GzipFile(fileobj=io.BytesIO(data)) as compressed:
+                data = compressed.read(max_size + 1)
+        if len(data) > max_size:
+            raise ValueError("NBT exceeds decompression size limit")
+        self.stream = io.BytesIO(data)
 
     def read(self, n: int) -> bytes:
         if not 0 <= n <= 64 * 1024 * 1024:

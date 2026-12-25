@@ -30,3 +30,20 @@ python civilization/tools/build_datapack.py build/anno_sparse_ruins.zip
 ```
 
 Read [structure findings](docs/STRUCTURES.md), [MCA / Player2 testing](docs/MCA_PLAYER2.md) and [draft NPC context](npc/world_context.txt). No independently approved fictional nations or history are introduced.
+
+## Second deliverable: portable original architecture + MCA test policy
+
+- [Port kit](docs/PORT_KIT.md): eight original geometry templates in
+  `datapacks/anno_port_kit`; no automatic generation. Use fresh test worlds.
+- [Layout and population plan](docs/PORT_LAYOUT.md): provisional, shore
+  orientation and terrain adaptation to be surveyed; no canon finalized.
+- [Schematic converter](tools/convert_structure.py): accepts structure NBT
+  and Sponge/WorldEdit v2/v3 geometry. Fails on unknown IDs, emits reports.
+- [MCA config preparer](tools/prepare_mca_config.py): safe, offline-first
+  policy merging against a freshly generated current config; opt-in
+  Player2 localhost without AI tools or online TTS.
+
+Verification: 19 unit tests pass. Eight templates round-trip without
+entities or block-entity data; TFC/RNR IDs checked against actual supplied
+JAR assets. Ten sample vanilla states converted with the same assets.
+No live Minecraft runtime, actual MCA JAR, or Player2 server tests.

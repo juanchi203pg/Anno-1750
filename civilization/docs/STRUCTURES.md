@@ -33,3 +33,12 @@ References:
 - https://modrinth.com/mod/yungs-better-mineshafts/version/1.21.1-NeoForge-5.1.1
 - https://modrinth.com/mod/moogs-voyager-structures/version/4.2.8-1.21-neoforge
 - https://mappings.dev/1.21.1/net/minecraft/world/level/levelgen/structure/placement/StructurePlacement.html
+
+## Additional candidate pin and license caution
+Towns and Towers has a published NeoForge/Fabric/Quilt 1.21.1 release
+1.13.11, with a loader-fix changelog. It is CC-BY-NC-SA-4.0, so review
+distribution/adaptation restrictions before redistributing any of its
+structure assets; do not presume compatibility with this TFC 4.2.16 build.
+Prefer the independent original port kit where licensing is uncertain.
+Its exact Cristel Lib dependency must be confirmed from the target JAR.
+Source: https://modrinth.com/datapack/towns-and-towers/version/DZxwgj6V

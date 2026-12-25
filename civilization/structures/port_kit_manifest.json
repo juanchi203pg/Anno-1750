@@ -1,0 +1,155 @@
+{
+  "warehouse": {
+    "id": "anno1750_port:warehouse",
+    "dimensions": [
+      15,
+      15,
+      13
+    ],
+    "solid_or_fixture_blocks": 824,
+    "air_blocks": 914,
+    "materials": {
+      "minecraft:air": 914,
+      "minecraft:glass_pane": 6,
+      "rnr:wood/shingles/pine": 13,
+      "rnr:wood/shingles/pine_stairs": 182,
+      "tfc:mud_bricks/fluvisol": 126,
+      "tfc:rock/bricks/limestone": 146,
+      "tfc:wood/planks/oak": 241,
+      "tfc:wood/stripped_log/oak": 110
+    }
+  },
+  "cottage": {
+    "id": "anno1750_port:cottage",
+    "dimensions": [
+      9,
+      11,
+      9
+    ],
+    "solid_or_fixture_blocks": 321,
+    "air_blocks": 167,
+    "materials": {
+      "minecraft:air": 167,
+      "minecraft:glass_pane": 6,
+      "rnr:wood/shingles/pine": 9,
+      "rnr:wood/shingles/pine_stairs": 72,
+      "tfc:mud_bricks/fluvisol": 46,
+      "tfc:rock/bricks/limestone": 50,
+      "tfc:wood/door/oak": 2,
+      "tfc:wood/planks/oak": 93,
+      "tfc:wood/stripped_log/oak": 43
+    }
+  },
+  "workshop": {
+    "id": "anno1750_port:workshop",
+    "dimensions": [
+      11,
+      12,
+      11
+    ],
+    "solid_or_fixture_blocks": 466,
+    "air_blocks": 369,
+    "materials": {
+      "minecraft:air": 369,
+      "minecraft:glass_pane": 6,
+      "rnr:wood/shingles/pine": 11,
+      "rnr:wood/shingles/pine_stairs": 110,
+      "tfc:mud_bricks/fluvisol": 57,
+      "tfc:rock/bricks/limestone": 112,
+      "tfc:wood/planks/oak": 103,
+      "tfc:wood/stripped_log/oak": 67
+    }
+  },
+  "pier": {
+    "id": "anno1750_port:pier",
+    "dimensions": [
+      7,
+      6,
+      13
+    ],
+    "solid_or_fixture_blocks": 153,
+    "air_blocks": 0,
+    "materials": {
+      "tfc:wood/fence/oak": 22,
+      "tfc:wood/log/oak": 40,
+      "tfc:wood/planks/oak": 91
+    }
+  },
+  "tavern": {
+    "id": "anno1750_port:tavern",
+    "dimensions": [
+      17,
+      20,
+      13
+    ],
+    "solid_or_fixture_blocks": 1224,
+    "air_blocks": 1366,
+    "materials": {
+      "minecraft:air": 1366,
+      "minecraft:glass_pane": 10,
+      "rnr:wood/shingles/pine": 13,
+      "rnr:wood/shingles/pine_slab": 13,
+      "rnr:wood/shingles/pine_stairs": 208,
+      "tfc:mud_bricks/fluvisol": 266,
+      "tfc:rock/bricks/limestone": 167,
+      "tfc:wood/door/oak": 4,
+      "tfc:wood/fence/oak": 8,
+      "tfc:wood/planks/oak": 423,
+      "tfc:wood/planks/oak_stairs": 8,
+      "tfc:wood/stripped_log/oak": 104
+    }
+  },
+  "assembly_hall": {
+    "id": "anno1750_port:assembly_hall",
+    "dimensions": [
+      13,
+      14,
+      11
+    ],
+    "solid_or_fixture_blocks": 610,
+    "air_blocks": 552,
+    "materials": {
+      "minecraft:air": 552,
+      "minecraft:glass_pane": 6,
+      "rnr:wood/shingles/pine": 11,
+      "rnr:wood/shingles/pine_stairs": 132,
+      "tfc:mud_bricks/fluvisol": 102,
+      "tfc:rock/bricks/limestone": 101,
+      "tfc:wood/door/oak": 4,
+      "tfc:wood/planks/oak": 178,
+      "tfc:wood/stripped_log/oak": 76
+    }
+  },
+  "market": {
+    "id": "anno1750_port:market",
+    "dimensions": [
+      15,
+      8,
+      9
+    ],
+    "solid_or_fixture_blocks": 325,
+    "air_blocks": 0,
+    "materials": {
+      "rnr:rock/flagstones/limestone": 135,
+      "rnr:wood/shingles/pine": 126,
+      "tfc:wood/planks/oak": 20,
+      "tfc:wood/stripped_log/oak": 44
+    }
+  },
+  "farm_plot": {
+    "id": "anno1750_port:farm_plot",
+    "dimensions": [
+      15,
+      4,
+      13
+    ],
+    "solid_or_fixture_blocks": 247,
+    "air_blocks": 0,
+    "materials": {
+      "rnr:rock/gravel_road/limestone": 13,
+      "tfc:dirt/fluvisol": 182,
+      "tfc:wood/fence/oak": 51,
+      "tfc:wood/fence_gate/oak": 1
+    }
+  }
+}

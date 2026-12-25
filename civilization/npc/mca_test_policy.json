@@ -1,0 +1,19 @@
+{
+  "allowGrimReaper": false,
+  "enableInfection": false,
+  "overwriteOriginalZombieVillagers": false,
+  "overwriteAllZombiesWithZombieVillagers": false,
+  "innSpawnsCultists": false,
+  "launchIntoDestiny": false,
+  "allowDestinyCommandOnce": false,
+  "allowDestinyCommandMoreThanOnce": false,
+  "allowDestinyTeleportation": false,
+  "allowVillagerTeleporting": false,
+  "villagerChatAIUseTools": false,
+  "villagerChatAIUseLongTermMemory": false,
+  "villagerChatAIUseSharedLongTermMemory": false,
+  "villagerChatAIIncludeSessionInformation": false,
+  "villagerChatAIContextPermissionLevel": 3,
+  "enableOnlineTTS": false,
+  "enableVillagerChatAI": false
+}

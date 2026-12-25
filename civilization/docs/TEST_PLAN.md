@@ -21,3 +21,15 @@ Start with a disposable profile / world, same Java 21 and NeoForge baseline. Do 
 Select a sheltered coastal location after testing TFC climate, freshwater, grain growing season, shipping depth and nearby forestry. Build dock, warehouses, marketplace, inn, workshops, modest houses, agriculture and connecting roads with TFC materials / Roads and Roofs. Prioritize actor-accessible doors, beds and workstations. Stage population: 5, 15, then 30–50. Use Forgematica and original/adaptable properly licensed schematics, with material conversion reviewed against TFC blockstates; no map assets or schematics yet imported.
 
 The shared LORE.md establishes three survivors of the Providence; the department brief describes arriving by ship at a colonial port. Director must decide how the opening reconciles these before building the final spawn sequence. No new nation, religion, culture or historical event finalized.
+
+## Second spike — completed offline
+- [x] 19 total unit tests: NBT/Sponge geometry, mapping, metadata stripping,
+  port modules, MCA config policy and legacy ruin tests.
+- [x] Verify actual TFC/RNR blockstate references for all eight original modules,
+  and round-trip each generated template through the independent read path.
+- [x] Test ten representative vanilla block states against actual JAR assets.
+- [x] Check MCA upstream 1.21.1 configuration and Player2 command behavior.
+- [ ] Runtime-place each module, inspect visuals, roof orientation, structural
+  stability, stairs and MCA building qualification. Runtime remains blocked.
+- [ ] Validate policy against actual MCA 7.8.4 generated config and run
+  offline, then consented Player2 dedicated-server trials.

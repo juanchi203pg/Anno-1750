@@ -14,3 +14,9 @@ Submit changes via pull requests with reproduction steps and test results.
 - [ ] Confirm starting-port opening against Providence canon; build where the actual TFC geography supports it.
 
 Department II uses `civilization` as directed. The pre-existing `world` branch is untouched.
+
+## Civilization — architecture and NPC configuration follow-up
+- [x] Eight original TFC/RNR port template assets and reproducible kit generator.
+- [x] Geometry conversion from NBT and Sponge schematics; strict material reports.
+- [x] Native MCA 1.21.1 source review and offline-first test configuration profile.
+- [ ] Game-place and assess geometry and TFC support; verify MCA registration, safe config against real 7.8.4, and food/trades.
