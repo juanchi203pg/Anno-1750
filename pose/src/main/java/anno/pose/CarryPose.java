@@ -1,4 +1,4 @@
-package anno.pose;
+package anno.pose.mixin;
 
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelPart;
