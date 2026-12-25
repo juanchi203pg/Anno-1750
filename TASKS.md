@@ -4,3 +4,13 @@
 - integration — Audit dependencies, historical progression and server compatibility.
 
 Submit changes via pull requests with reproduction steps and test results.
+
+## Civilization (Department II)
+- [x] Inspect supplied TFC Ruins NBT, loot processors and structure registry references.
+- [x] Experimental sparse-ruins datapack and static tool/tests under `civilization/`.
+- [ ] Fresh TFC world and dedicated-server tests before alpha inclusion.
+- [ ] Obtain TFC Structure Compat and chosen settlement-provider JARs plus MCA Reborn 7.8.4 and dependencies; test independently, then together.
+- [ ] Verify native Player2 multiplayer, persistent lore contexts, NPC food/trade; coordinate supernatural content removal and economy with integration.
+- [ ] Confirm starting-port opening against Providence canon; build where the actual TFC geography supports it.
+
+Department II uses `civilization` as directed. The pre-existing `world` branch is untouched.
