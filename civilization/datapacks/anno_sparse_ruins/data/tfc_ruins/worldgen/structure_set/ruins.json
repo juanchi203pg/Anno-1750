@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "tfc_ruins:ruin_small",
+      "weight": 3
+    },
+    {
+      "structure": "tfc_ruins:ruin_beach",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 17501391,
+    "spacing": 64,
+    "separation": 16
+  }
+}
