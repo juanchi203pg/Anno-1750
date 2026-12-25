@@ -47,3 +47,9 @@ Verification: 19 unit tests pass. Eight templates round-trip without
 entities or block-entity data; TFC/RNR IDs checked against actual supplied
 JAR assets. Ten sample vanilla states converted with the same assets.
 No live Minecraft runtime, actual MCA JAR, or Player2 server tests.
+
+The general `tools/audit_worldgen.py` scanner also indexes candidate
+structure-mod JARs and flags registry references, overlapping resources,
+potential fantasy content and progression rewards. Baseline tested on the
+actual supplied TFC and TFC Ruins JARs. Use this before adding providers.
+There are now 21 passing offline tests.

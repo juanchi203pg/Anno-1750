@@ -42,3 +42,26 @@ structure assets; do not presume compatibility with this TFC 4.2.16 build.
 Prefer the independent original port kit where licensing is uncertain.
 Its exact Cristel Lib dependency must be confirmed from the target JAR.
 Source: https://modrinth.com/datapack/towns-and-towers/version/DZxwgj6V
+
+## General candidate scanner
+`audit_worldgen.py` is now available for candidate JARs before installation.
+It indexes structure sets, structures, pools, processors, biome resources,
+biome tags, structure NBT and loot tables, checks non-vanilla references and
+random-spread ranges, flags heuristic fantasy/progression candidates, and
+reports overlapping resource paths (including a compatibility pack overriding
+a provider). This is a manual review aid, not an automatic removal system:
+NeoForge conditions, mixins, vanilla resource resolution and merged tags
+need an actual server.
+
+```sh
+python civilization/tools/audit_worldgen.py TFC.jar candidate.jar compat.jar --out build/worldgen-review.json
+```
+Pass JAR paths in ascending resource priority. It tests the user-supplied
+original Ruins baseline, finding the out-of-range salt, 21 embedded reward
+review entries and 27 processor reward review entries. Those counts are
+resource/item combinations flagged heuristically, not quantities or proof of
+bad loot. Including the full TFC JAR, it read 566 templates, 125 biome
+resources and 4,630 loot tables. The published TFC Structure Compat source
+link currently returns 404 through available GitHub access; the published
+description is not enough to verify its mixins. Obtain the actual 0.3.1 JAR
+to audit before choosing a village provider.
