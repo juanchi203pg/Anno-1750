@@ -1,0 +1,389 @@
+{
+  "orientation": "north-facing waterfront",
+  "plot_count": 14,
+  "road_blocks": 846,
+  "reachable_road_blocks": 846,
+  "bounds_xz": [
+    0,
+    -13,
+    80,
+    54
+  ],
+  "footprints": {
+    "landing": [
+      7,
+      -13,
+      13,
+      -1
+    ],
+    "cargo": [
+      3,
+      3,
+      17,
+      15
+    ],
+    "craft": [
+      23,
+      3,
+      33,
+      13
+    ],
+    "market": [
+      38,
+      4,
+      52,
+      12
+    ],
+    "lodging": [
+      58,
+      3,
+      74,
+      15
+    ],
+    "house_1": [
+      5,
+      24,
+      13,
+      32
+    ],
+    "house_2": [
+      18,
+      24,
+      26,
+      32
+    ],
+    "house_3": [
+      31,
+      24,
+      39,
+      32
+    ],
+    "house_4": [
+      5,
+      39,
+      13,
+      47
+    ],
+    "house_5": [
+      18,
+      39,
+      26,
+      47
+    ],
+    "house_6": [
+      31,
+      39,
+      39,
+      47
+    ],
+    "community": [
+      48,
+      24,
+      60,
+      34
+    ],
+    "field_1": [
+      63,
+      26,
+      77,
+      38
+    ],
+    "field_2": [
+      63,
+      42,
+      77,
+      54
+    ]
+  },
+  "plots": [
+    {
+      "name": "landing",
+      "template": "pier",
+      "anchor": [
+        7,
+        -3,
+        -13
+      ],
+      "entrance": [
+        10,
+        -1
+      ],
+      "approach": [
+        10,
+        0
+      ],
+      "stage": "waterfront",
+      "solid_or_fixture_blocks": 153
+    },
+    {
+      "name": "cargo",
+      "template": "warehouse",
+      "anchor": [
+        3,
+        0,
+        3
+      ],
+      "entrance": [
+        10,
+        3
+      ],
+      "approach": [
+        10,
+        2
+      ],
+      "stage": "waterfront",
+      "solid_or_fixture_blocks": 824
+    },
+    {
+      "name": "craft",
+      "template": "workshop",
+      "anchor": [
+        23,
+        0,
+        3
+      ],
+      "entrance": [
+        28,
+        3
+      ],
+      "approach": [
+        28,
+        2
+      ],
+      "stage": "waterfront",
+      "solid_or_fixture_blocks": 466
+    },
+    {
+      "name": "market",
+      "template": "market",
+      "anchor": [
+        38,
+        1,
+        4
+      ],
+      "entrance": [
+        45,
+        4
+      ],
+      "approach": [
+        45,
+        3
+      ],
+      "stage": "waterfront",
+      "solid_or_fixture_blocks": 325
+    },
+    {
+      "name": "lodging",
+      "template": "tavern",
+      "anchor": [
+        58,
+        0,
+        3
+      ],
+      "entrance": [
+        66,
+        3
+      ],
+      "approach": [
+        66,
+        2
+      ],
+      "stage": "waterfront",
+      "solid_or_fixture_blocks": 1224
+    },
+    {
+      "name": "house_1",
+      "template": "cottage",
+      "anchor": [
+        5,
+        0,
+        24
+      ],
+      "entrance": [
+        9,
+        24
+      ],
+      "approach": [
+        9,
+        23
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "house_2",
+      "template": "cottage",
+      "anchor": [
+        18,
+        0,
+        24
+      ],
+      "entrance": [
+        22,
+        24
+      ],
+      "approach": [
+        22,
+        23
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "house_3",
+      "template": "cottage",
+      "anchor": [
+        31,
+        0,
+        24
+      ],
+      "entrance": [
+        35,
+        24
+      ],
+      "approach": [
+        35,
+        23
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "house_4",
+      "template": "cottage",
+      "anchor": [
+        5,
+        0,
+        39
+      ],
+      "entrance": [
+        9,
+        39
+      ],
+      "approach": [
+        9,
+        38
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "house_5",
+      "template": "cottage",
+      "anchor": [
+        18,
+        0,
+        39
+      ],
+      "entrance": [
+        22,
+        39
+      ],
+      "approach": [
+        22,
+        38
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "house_6",
+      "template": "cottage",
+      "anchor": [
+        31,
+        0,
+        39
+      ],
+      "entrance": [
+        35,
+        39
+      ],
+      "approach": [
+        35,
+        38
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 321
+    },
+    {
+      "name": "community",
+      "template": "assembly_hall",
+      "anchor": [
+        48,
+        0,
+        24
+      ],
+      "entrance": [
+        54,
+        24
+      ],
+      "approach": [
+        54,
+        23
+      ],
+      "stage": "residential",
+      "solid_or_fixture_blocks": 610
+    },
+    {
+      "name": "field_1",
+      "template": "farm_plot",
+      "anchor": [
+        63,
+        1,
+        26
+      ],
+      "entrance": [
+        70,
+        26
+      ],
+      "approach": [
+        70,
+        25
+      ],
+      "stage": "fields",
+      "solid_or_fixture_blocks": 247
+    },
+    {
+      "name": "field_2",
+      "template": "farm_plot",
+      "anchor": [
+        63,
+        1,
+        42
+      ],
+      "entrance": [
+        70,
+        42
+      ],
+      "approach": [
+        70,
+        41
+      ],
+      "stage": "fields",
+      "solid_or_fixture_blocks": 247
+    }
+  ],
+  "materials": {
+    "minecraft:glass_pane": 64,
+    "rnr:rock/flagstones/limestone": 135,
+    "rnr:rock/gravel_road/limestone": 872,
+    "rnr:wood/shingles/pine": 228,
+    "rnr:wood/shingles/pine_slab": 13,
+    "rnr:wood/shingles/pine_stairs": 1064,
+    "tfc:dirt/fluvisol": 364,
+    "tfc:mud_bricks/fluvisol": 827,
+    "tfc:rock/bricks/limestone": 826,
+    "tfc:wood/door/oak": 20,
+    "tfc:wood/fence/oak": 132,
+    "tfc:wood/fence_gate/oak": 2,
+    "tfc:wood/log/oak": 40,
+    "tfc:wood/planks/oak": 1614,
+    "tfc:wood/planks/oak_stairs": 8,
+    "tfc:wood/stripped_log/oak": 659
+  },
+  "limitations": [
+    "Static floor and street approach checks, not MCA pathfinding.",
+    "Existing terrain must be flat, supported and free of objects.",
+    "No clearing, automatic placement, furniture, NPCs or spawn changes."
+  ]
+}
